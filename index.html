@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>PastSense Mini Digital Heritage Twin</title>
+  </head>
+  <body>
+    <div id="app">
+      <aside id="panel">
+        <h1>PastSense-Inspired Digital Heritage Twin</h1>
+        <p class="subtitle">
+          Interactive 3D demo for software engineering + computational
+          archaeology.
+        </p>
+
+        <section>
+          <h2>Selected element</h2>
+          <div id="object-info">
+            Click an artefact, wall, column, or sensing point.
+          </div>
+        </section>
+
+        <section>
+          <h2>Reconstruction state</h2>
+          <label for="timeline">Ruins ↔ Reconstructed past</label>
+          <input id="timeline" type="range" min="0" max="100" value="55" />
+          <p id="timeline-label">55% reconstructed</p>
+        </section>
+
+        <section>
+          <h2>Layers</h2>
+          <label
+            ><input id="toggle-lidar" type="checkbox" checked /> Simulated LiDAR
+            / remote-sensing points</label
+          >
+          <label
+            ><input id="toggle-metadata" type="checkbox" checked /> Metadata
+            labels</label
+          >
+        </section>
+
+        <section>
+          <h2>Purpose</h2>
+          <p>
+            This demo demonstrates a basic digital-twin workflow: 3D
+            representation, object metadata, sensing layer, user interaction,
+            and evaluation-ready artefacts.
+          </p>
+        </section>
+      </aside>
+      <main id="canvas-container"></main>
+    </div>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>

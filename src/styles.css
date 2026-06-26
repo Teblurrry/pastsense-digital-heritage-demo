@@ -1,0 +1,90 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  background: #111;
+  color: #f8f8f8;
+}
+
+#app {
+  display: grid;
+  grid-template-columns: 360px 1fr;
+  min-height: 100vh;
+}
+
+#panel {
+  padding: 20px;
+  background: #171717;
+  border-right: 1px solid #333;
+  overflow-y: auto;
+}
+
+h1 {
+  font-size: 1.35rem;
+  margin: 0 0 8px;
+}
+
+.subtitle {
+  color: #cfcfcf;
+  font-size: 0.9rem;
+  line-height: 1.4;
+}
+
+h2 {
+  font-size: 1rem;
+  margin-top: 22px;
+  border-bottom: 1px solid #333;
+  padding-bottom: 6px;
+}
+
+#object-info {
+  background: #222;
+  border: 1px solid #383838;
+  padding: 12px;
+  border-radius: 8px;
+  line-height: 1.45;
+  min-height: 110px;
+}
+
+#timeline {
+  width: 100%;
+}
+
+label {
+  display: block;
+  margin: 10px 0;
+}
+
+#canvas-container {
+  position: relative;
+  min-height: 100vh;
+}
+
+.label {
+  position: absolute;
+  color: white;
+  background: rgba(0,0,0,0.62);
+  padding: 4px 7px;
+  border-radius: 6px;
+  font-size: 12px;
+  pointer-events: none;
+  transform: translate(-50%, -50%);
+  white-space: nowrap;
+}
+
+@media (max-width: 850px) {
+  #app {
+    grid-template-columns: 1fr;
+  }
+
+  #panel {
+    max-height: 45vh;
+  }
+
+  #canvas-container {
+    min-height: 55vh;
+  }
+}
